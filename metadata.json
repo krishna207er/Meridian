@@ -1,0 +1,8 @@
+{
+  "name": "Meridian",
+  "description": "Quiet, editorial group trip planner and budget calculator for travelling with friends across major and minor destinations in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
